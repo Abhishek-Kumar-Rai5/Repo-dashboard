@@ -27,7 +27,7 @@
     "react-tiny-popover": "^8.1.4",
     "styled-components": "^5.3.11",
     "tailwindcss": "^3.4.16",
-    "typescript": "^5.7.2",
+    "typescript": "^6.0.2",
     "usehooks-ts": "^3.1.0"
   },
   "homepage": "https://sbv-world-health-org-metrics.github.io/sbv-world-health-org-metrics/",
